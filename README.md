@@ -30,9 +30,12 @@ genai-fly/
 ├── 02-aws/
 │   ├── 1_network/
 │   │   └── AWS_Networking_VPC.md           # VPCs, subnets, CIDR blocks, IP planning
-│   └── 2_S3/
-│       ├── AWS_S3.md                       # S3 basics and day-to-day operations with Boto3
-│       └── S3_Day_to_Day_Operations.ipynb  # Hands-on: buckets, upload, list, download, presigned URLs
+│   ├── 2_S3/
+│   │   ├── AWS_S3.md                       # S3 basics and day-to-day operations with Boto3
+│   │   └── S3_Day_to_Day_Operations.ipynb  # Hands-on: buckets, upload, list, download, presigned URLs
+│   └── 3_dynamo_db/
+│       ├── AWS_DynamoDB.md                 # What DynamoDB is, keys, safe writes, GSIs, TTL, chat memory
+│       └── DynamoDB_Operations.ipynb       # Hands-on: tables, CRUD, GSI, chat history with TTL
 └── README.md
 ```
 
