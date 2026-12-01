@@ -26,6 +26,7 @@ genai-fly/
 │   ├── 06_OOP_Inheritance_ABC.ipynb        # Inheritance, ABCs, composition, class methods
 │   ├── 07_Pydantic_Database.ipynb          # Pydantic validation and database basics
 │   ├── 08_HTTP_Requests.ipynb              # HTTP requests and APIs
+│   ├── 09_Exception_Handling_Logging.ipynb # Exception handling, logging, and retry
 │   └── employee.csv                        # Sample customer data read in notebook 04
 ├── 02-aws/
 │   ├── 1_network/
@@ -51,6 +52,7 @@ genai-fly/
 | 06 | [OOP Part 2: Inheritance and ABCs](01-python/06_OOP_Inheritance_ABC.ipynb) | inheritance · method overriding · abstract base classes (`ABC`, `@abstractmethod`) · public/protected/private naming · `@classmethod` · `@staticmethod` · composition · `isinstance()` |
 | 07 | [Pydantic and Databases](01-python/07_Pydantic_Database.ipynb) | Pydantic models · field constraints · optional fields · allowed values · validating dictionaries and JSON · serializing models · nested models · AI classification validation · database basics · PostgreSQL |
 | 08 | [HTTP Requests and APIs](01-python/08_HTTP_Requests.ipynb) | APIs · GET · query parameters · HTTP status codes · POST · PUT/PATCH · DELETE · headers and authentication · network and HTTP errors · validating API responses with Pydantic |
+| 09 | [Exception Handling, Logging & Retry](01-python/09_Exception_Handling_Logging.ipynb) | exceptions · `try`/`except` · `finally` · `raise` · logging levels · handling bad CSV rows · retrying temporary failures |
 
 ## ⚙️ Getting Started
 
