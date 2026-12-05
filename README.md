@@ -27,6 +27,7 @@ genai-fly/
 │   ├── 07_Pydantic_Database.ipynb          # Pydantic validation and database basics
 │   ├── 08_HTTP_Requests.ipynb              # HTTP requests and APIs
 │   ├── 09_Exception_Handling_Logging.ipynb # Exception handling, logging, and retry
+│   ├── 10_Async.ipynb                      # Async Python and concurrent API requests
 │   └── employee.csv                        # Sample customer data read in notebook 04
 ├── 02-aws/
 │   ├── 1_network/
@@ -53,6 +54,7 @@ genai-fly/
 | 07 | [Pydantic and Databases](01-python/07_Pydantic_Database.ipynb) | Pydantic models · field constraints · optional fields · allowed values · validating dictionaries and JSON · serializing models · nested models · AI classification validation · database basics · PostgreSQL |
 | 08 | [HTTP Requests and APIs](01-python/08_HTTP_Requests.ipynb) | APIs · GET · query parameters · HTTP status codes · POST · PUT/PATCH · DELETE · headers and authentication · network and HTTP errors · validating API responses with Pydantic |
 | 09 | [Exception Handling, Logging & Retry](01-python/09_Exception_Handling_Logging.ipynb) | exceptions · `try`/`except` · `finally` · `raise` · logging levels · handling bad CSV rows · retrying temporary failures |
+| 10 | [Async Python](01-python/10_Async.ipynb) | `async`/`await` · `asyncio.gather()` · errors and timeouts · concurrent HTTPX requests · Pydantic validation · concurrency limits · AI engineering |
 
 ## ⚙️ Getting Started
 
