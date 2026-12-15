@@ -35,9 +35,21 @@ genai-fly/
 │   ├── 2_S3/
 │   │   ├── AWS_S3.md                       # S3 basics and day-to-day operations with Boto3
 │   │   └── S3_Day_to_Day_Operations.ipynb  # Hands-on: buckets, upload, list, download, presigned URLs
-│   └── 3_dynamo_db/
-│       ├── AWS_DynamoDB.md                 # What DynamoDB is, keys, safe writes, GSIs, TTL, chat memory
-│       └── DynamoDB_Operations.ipynb       # Hands-on: tables, CRUD, GSI, chat history with TTL
+│   ├── 3_dynamo_db/
+│   │   ├── AWS_DynamoDB.md                 # What DynamoDB is, keys, safe writes, GSIs, TTL, chat memory
+│   │   └── DynamoDB_Operations.ipynb       # Hands-on: tables, CRUD, GSI, chat history with TTL
+│   └── 4_iam_lambda_s3_dynamodb/
+│       ├── 02_AWS_IAM.md                   # IAM identities, policies, roles, and least privilege
+│       ├── Lab_Lambda_S3_to_DynamoDB.md     # AWS console walkthrough
+│       └── lab_lambda_s3_dynamodb/
+│           ├── README.md                   # Step-by-step lab guide
+│           ├── lambda_function.py          # Reads employee JSON from S3 and writes to DynamoDB
+│           ├── data/
+│           │   ├── employees.json          # Initial sample data
+│           │   └── new-hires.json           # Second batch of sample data
+│           └── policies/
+│               ├── permissions-policy.json # What the Lambda function can access
+│               └── trust-policy.json       # Lets Lambda assume the IAM role
 └── README.md
 ```
 
@@ -56,9 +68,15 @@ genai-fly/
 | 09 | [Exception Handling, Logging & Retry](01-python/09_Exception_Handling_Logging.ipynb) | exceptions · `try`/`except` · `finally` · `raise` · logging levels · handling bad CSV rows · retrying temporary failures |
 | 10 | [Async Python](01-python/10_Async.ipynb) | `async`/`await` · `asyncio.gather()` · errors and timeouts · concurrent HTTPX requests · Pydantic validation · concurrency limits · AI engineering |
 
+### AWS: IAM, Lambda, S3, and DynamoDB
+
+- [AWS IAM for beginners](02-aws/4_iam_lambda_s3_dynamodb/02_AWS_IAM.md) — users, groups, roles, policies, and least privilege.
+- [S3 to DynamoDB with Lambda: console lab](02-aws/4_iam_lambda_s3_dynamodb/Lab_Lambda_S3_to_DynamoDB.md) — load employee records from an S3 JSON file into DynamoDB.
+- [Step-by-step lab guide](02-aws/4_iam_lambda_s3_dynamodb/lab_lambda_s3_dynamodb/README.md) — includes the Lambda handler, sample JSON files, and IAM policy templates.
+
 ## ⚙️ Getting Started
 
-The examples are Jupyter notebooks. To run them locally, create and activate a virtual environment, then install Jupyter:
+To run the Jupyter notebooks locally, create and activate a virtual environment, then install Jupyter:
 
 ```bash
 python3 -m venv .venv
