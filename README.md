@@ -38,18 +38,34 @@ genai-fly/
 │   ├── 3_dynamo_db/
 │   │   ├── AWS_DynamoDB.md                 # What DynamoDB is, keys, safe writes, GSIs, TTL, chat memory
 │   │   └── DynamoDB_Operations.ipynb       # Hands-on: tables, CRUD, GSI, chat history with TTL
-│   └── 4_iam_lambda_s3_dynamodb/
-│       ├── 02_AWS_IAM.md                   # IAM identities, policies, roles, and least privilege
-│       ├── Lab_Lambda_S3_to_DynamoDB.md     # AWS console walkthrough
-│       └── lab_lambda_s3_dynamodb/
-│           ├── README.md                   # Step-by-step lab guide
-│           ├── lambda_function.py          # Reads employee JSON from S3 and writes to DynamoDB
-│           ├── data/
-│           │   ├── employees.json          # Initial sample data
-│           │   └── new-hires.json           # Second batch of sample data
-│           └── policies/
-│               ├── permissions-policy.json # What the Lambda function can access
-│               └── trust-policy.json       # Lets Lambda assume the IAM role
+│   ├── 4_iam_lambda_s3_dynamodb/
+│   │   ├── 02_AWS_IAM.md                   # IAM identities, policies, roles, and least privilege
+│   │   ├── Lab_Lambda_S3_to_DynamoDB.md     # AWS console walkthrough
+│   │   └── lab_lambda_s3_dynamodb/
+│   │       ├── README.md                   # Step-by-step lab guide
+│   │       ├── lambda_function.py          # Reads employee JSON from S3 and writes to DynamoDB
+│   │       ├── data/
+│   │       │   ├── employees.json          # Initial sample data
+│   │       │   └── new-hires.json           # Second batch of sample data
+│   │       └── policies/
+│   │           ├── permissions-policy.json # What the Lambda function can access
+│   │           └── trust-policy.json       # Lets Lambda assume the IAM role
+│   └── 5_dynamo_streams_sns_sqs/
+│       ├── Lab_DynamoDB_Streams_SNS_SQS.md # AWS console walkthrough for new-employee notifications
+│       ├── README.md                      # Step-by-step lab guide
+│       ├── lambda.py                      # Logs DynamoDB insert, update, and delete events
+│       ├── data/
+│       │   └── week2-hires.json            # Sample records that trigger notifications
+│       ├── policies/
+│       │   ├── publisher-policy.json      # Lets the publisher read the stream and publish to SNS
+│       │   ├── queue-attributes.json       # Queue policy in the format expected by the AWS CLI
+│       │   ├── queue-policy.json           # Lets the SNS topic send messages to the SQS queue
+│       │   ├── trust-policy.json           # Lets Lambda assume the IAM roles
+│       │   └── worker-policy.json          # Lets the worker consume SQS messages
+│       ├── publisher/
+│       │   └── lambda_function.py          # Publishes new-employee events to SNS
+│       └── worker/
+│           └── lambda_function.py          # Optional SQS consumer for IT onboarding
 └── README.md
 ```
 
@@ -73,6 +89,11 @@ genai-fly/
 - [AWS IAM for beginners](02-aws/4_iam_lambda_s3_dynamodb/02_AWS_IAM.md) — users, groups, roles, policies, and least privilege.
 - [S3 to DynamoDB with Lambda: console lab](02-aws/4_iam_lambda_s3_dynamodb/Lab_Lambda_S3_to_DynamoDB.md) — load employee records from an S3 JSON file into DynamoDB.
 - [Step-by-step lab guide](02-aws/4_iam_lambda_s3_dynamodb/lab_lambda_s3_dynamodb/README.md) — includes the Lambda handler, sample JSON files, and IAM policy templates.
+
+### AWS: DynamoDB Streams, SNS, and SQS
+
+- [New-employee notifications: console lab](02-aws/5_dynamo_streams_sns_sqs/Lab_DynamoDB_Streams_SNS_SQS.md) — use DynamoDB Streams and Lambda to publish new hires to SNS for email and SQS delivery.
+- [Step-by-step lab guide](02-aws/5_dynamo_streams_sns_sqs/README.md) — builds on the S3-to-DynamoDB lab and adds an optional SQS worker for IT onboarding.
 
 ## ⚙️ Getting Started
 
